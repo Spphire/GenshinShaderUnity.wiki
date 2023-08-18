@@ -6,6 +6,8 @@
 
 net6.0-windows ..GUI.exe打开
 
-Misc.-> Build CAB Map
+Misc.-> Build CAB Map 路径 Yuanshen_Data
+
+Misc.-> Build Asset Map 路径1 Yuanshen_Data 路径2 输出路径
 
 
