@@ -10,4 +10,6 @@ Misc.-> Build CAB Map 路径 Yuanshen_Data
 
 Misc.-> Build Asset Map 路径1 Yuanshen_Data 路径2 输出路径
 
+[原神4.0前教学]https://gist.github.com/Modder4869/0f5371f8879607eb95b8e63badca227e
+
 
